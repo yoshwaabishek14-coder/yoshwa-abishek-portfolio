@@ -81,7 +81,7 @@ const DEFAULT_PORTFOLIO_CONFIG = {
     githubUrl: 'https://github.com/yoshwaabishek14-coder',
     university: 'Presidency University, Bengaluru',
     degree: 'Master of Computer Applications (MCA) — 2026',
-    languages: ['English', 'Tamil', 'Kannada', 'Hindi (Proficient)'],
+    languages: ['English', 'Tamil', 'Kannada'],
     coreHighlights: [
       { label: 'Data Analysis', skillId: 'skill-data-analysis', color: '#16A6A1', icon: 'activity' },
       { label: 'SQL', skillId: 'skill-sql', color: '#2878B5', icon: 'database' },
@@ -91,7 +91,7 @@ const DEFAULT_PORTFOLIO_CONFIG = {
     ],
     // Place your PDF resume inside `/public/Yoshwa_Abishek_Y_Data_Analyst.pdf`
     // or attach it live via the "Customize & Deploy" drawer.
-    resumeUrl: '',
+    resumeUrl: '/Yoshwa_Abishek_Y_Data_Analyst.pdf',
     resumeFileName: 'Yoshwa_Abishek_Y_Data_Analyst.pdf',
   },
 
