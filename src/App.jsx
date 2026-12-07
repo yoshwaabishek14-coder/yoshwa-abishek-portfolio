@@ -185,12 +185,12 @@ const DEFAULT_PORTFOLIO_CONFIG = {
       {
         id: 'exec-overview',
         caption: 'Executive Revenue, Orders & KPI Summary (Power BI)',
-        imageUrl: '"D:\Screenshot 2026-12-02 211014.png"',
+        imageUrl: 'public/screenshots/Screenshot 2026-12-02 211014.png',
       },
       {
         id: 'regional-delivery',
         caption: 'Category Profitability, State-Wise Revenue & Delivery Efficiency (Power BI)',
-        imageUrl: '"D:\Screenshot 2026-12-02 211231.png"',
+        imageUrl: 'public/screenshots/Screenshot 2026-12-02 211231.png',
       },
     ],
     objectives: [
