@@ -304,7 +304,7 @@ const DEFAULT_PORTFOLIO_CONFIG = {
       verifiedSummary:
         'Validated image recognition outputs and tested computer vision workflows for automated identification.',
       verifiedTech: ['Python', 'OpenCV', 'Deep Learning'],
-      repoUrl: 'https://github.com/yoshwaabishek14-coder',
+      repoUrl: 'https://github.com/yoshwaabishek14-coder/ai-missing-persons-identification',
     },
     {
       id: 'two-cloud-secure-db',
